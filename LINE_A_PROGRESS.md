@@ -4,9 +4,9 @@
 
 ```text
 Current Stage: A1
-Current Lesson: NOT_STARTED
+Current Lesson: A1 Lesson 02 - NOT_STARTED
 Overall Status: ACTIVE
-Next Allowed Action: Define and review the A1 Lesson 01 implementation card
+Next Allowed Action: Create and review the A1 Lesson 02 implementation card
 ```
 
 ## 阶段看板
@@ -14,7 +14,7 @@ Next Allowed Action: Define and review the A1 Lesson 01 implementation card
 | Stage | Topic | Status | Tests | Prediction | Manual Change | Understanding Score | Gate |
 |---|---|---|---|---|---|---|---|
 | A0 | Deterministic Python Workflow | COMPLETED | PASSED | PASSED | PASSED | 15/18 (83.3%) | PASS |
-| A1 | Single LLM and Structured Output | OPEN | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
+| A1 | Single LLM and Structured Output | IN_PROGRESS | PARTIAL_PASS | PASSED | PASSED | NOT_SCORED | NOT_EVALUATED |
 | A2 | Tool Calling and Studio Observation | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A3 | Manual Agent Loop | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A4 | Reliability, Tests, Trace and Evaluation | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
@@ -25,11 +25,12 @@ Next Allowed Action: Define and review the A1 Lesson 01 implementation card
 ## 当前阻塞项
 
 ```text
-None. A1 planning may begin.
+None. A1 Lesson 01 real-model Smoke Test is blocked by missing Provider Key.
+This does not block planning A1 Lesson 02.
 ```
 
 ## 下一唯一动作
 
 ```text
-Create and review the A1 Lesson 01 implementation card.
+Create and review the A1 Lesson 02 implementation card.
 ```

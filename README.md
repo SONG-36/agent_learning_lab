@@ -8,11 +8,13 @@
 README.md
 → LINE_A_LEARNING_CHARTER.md
 → LINE_A_PROGRESS.md
+→ notes/README.md（Line A 累计学习知识索引）
 ```
 
 - `README.md`：项目入口。
 - `LINE_A_LEARNING_CHARTER.md`：唯一课程事实源。
 - `LINE_A_PROGRESS.md`：轻量进度看板。
+- `notes/README.md`：Line A 累计学习索引。
 
 ## 外部工具定位
 

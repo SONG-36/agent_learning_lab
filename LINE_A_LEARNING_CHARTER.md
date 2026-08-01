@@ -174,6 +174,95 @@ Local Read-only Path
 
 每课缺一不可的证据是：不看代码的**解释**；运行前对节点顺序、State、输出、路由和失败的**预测**；至少一项 Andy 本人的**修改**；至少一项 Andy 本人新增或修改的**证明**测试。Codex 不得代答预测题、代做手工修改或本人负责的测试。
 
+## Lesson Closure Record Protocol
+
+每个 Lesson 在宣布通过前，必须先完成且同步以下四类记录：
+
+1. 对应 Lesson 笔记（如 `notes/a0_lesson_01.md` / `notes/a1_lesson_01.md`）
+2. `notes/README.md` 累计知识索引
+3. `LINE_A_PROGRESS.md` 课程进度
+4. 对应 Git Commit
+
+任一缺失都视为：
+
+```text
+Lesson Closure: INCOMPLETE
+```
+
+不得推进下一 Lesson 代码实现。
+
+每课独立笔记必须至少包含：
+
+- Lesson 目标
+- 唯一新增核心概念
+- 数据流
+- 新增术语
+- 模型职责
+- 确定性代码职责
+- 输入与输出
+- 运行前预测
+- 实际运行结果
+- 测试结果
+- Andy 本人修改
+- 测试修改是谁完成
+- 当前限制
+- Gate 结果
+- 上游来源与版本（如使用）
+
+不适用项必须使用：
+
+```text
+NOT_APPLICABLE
+```
+
+`notes/README.md` 在每课结束时必须同步更新：
+- Lesson Index
+- 已掌握概念
+- 核心数据流
+- 文件位置
+- 测试结果
+- 限制与阻塞
+- Gate
+- Commit
+
+`LINE_A_PROGRESS.md` 在每课结束时必须同步更新：
+- Current Stage
+- Current Lesson
+- Tests
+- Prediction
+- Manual Change
+- Understanding Score
+- Gate
+- Current Blocker
+- Next Allowed Action
+
+未提前更新上述内容，需触发：
+
+```text
+LESSON_CLOSURE_PROTOCOL_INCOMPLETE
+```
+
+并停止提交。
+
+对于 `CONDITIONAL_PASS`，Commit message 可仍使用 `learn: complete ...`，但笔记与进度必须明确保留阻塞项与待办。
+
+只有在同时满足：
+
+```text
+Lesson Notes: UPDATED
+Learning Index: UPDATED
+Progress: UPDATED
+Tests: PASSED or explicitly BLOCKED
+Git Commit: CREATED
+Worktree: CLEAN
+```
+
+后，才能将下一课设置为：
+
+```text
+Next Lesson Planning: OPEN
+```
+
 评分为 0（完全不知道）、1（只能复述术语）、2（能解释局部机制）、3（能解释完整过程、预测失败并设计验证）。Gate 条件：总分至少 80%；六个核心问题以及输入、State、模型、工具、路由、终止、测试均不低于 2；且本人完成预测、手工修改、测试修改和删除组件影响解释。流程仅能是：Codex 提供实现和测试证据 → Andy 完成预测、解释和手工修改 → ChatGPT 审核理解 → Andy 确认是否进入下一阶段。Codex 不得宣布通过。
 
 ## 7. Visualization-First Learning Protocol

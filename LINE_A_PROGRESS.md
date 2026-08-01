@@ -3,18 +3,18 @@
 ## 当前状态
 
 ```text
-Current Stage: A0
+Current Stage: A1
 Current Lesson: NOT_STARTED
 Overall Status: ACTIVE
-Next Allowed Action: Create and review the A0 Lesson 01 implementation card.
+Next Allowed Action: Define and review the A1 Lesson 01 implementation card
 ```
 
 ## 阶段看板
 
 | Stage | Topic | Status | Tests | Prediction | Manual Change | Understanding Score | Gate |
 |---|---|---|---|---|---|---|---|
-| A0 | Deterministic Python Workflow | OPEN | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
-| A1 | Single LLM and Structured Output | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
+| A0 | Deterministic Python Workflow | COMPLETED | PASSED | PASSED | PASSED | 15/18 (83.3%) | PASS |
+| A1 | Single LLM and Structured Output | OPEN | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A2 | Tool Calling and Studio Observation | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A3 | Manual Agent Loop | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A4 | Reliability, Tests, Trace and Evaluation | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
@@ -25,11 +25,11 @@ Next Allowed Action: Create and review the A0 Lesson 01 implementation card.
 ## 当前阻塞项
 
 ```text
-None. A0 planning may begin.
+None. A1 planning may begin.
 ```
 
 ## 下一唯一动作
 
 ```text
-Create and review the A0 Lesson 01 implementation card.
+Create and review the A1 Lesson 01 implementation card.
 ```

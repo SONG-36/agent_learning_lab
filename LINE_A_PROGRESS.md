@@ -6,14 +6,14 @@
 Current Stage: A0
 Current Lesson: NOT_STARTED
 Overall Status: ACTIVE
-Next Allowed Action: Initialize Git and commit the approved Line A planning baseline.
+Next Allowed Action: Create and review the A0 Lesson 01 implementation card.
 ```
 
 ## 阶段看板
 
 | Stage | Topic | Status | Tests | Prediction | Manual Change | Understanding Score | Gate |
 |---|---|---|---|---|---|---|---|
-| A0 | Deterministic Python Workflow | PLANNING_BASELINE_PENDING | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
+| A0 | Deterministic Python Workflow | OPEN | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A1 | Single LLM and Structured Output | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A2 | Tool Calling and Studio Observation | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
 | A3 | Manual Agent Loop | LOCKED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_SCORED | NOT_EVALUATED |
@@ -25,11 +25,11 @@ Next Allowed Action: Initialize Git and commit the approved Line A planning base
 ## 当前阻塞项
 
 ```text
-The repository has no Git history. A planning baseline must be created before A0 implementation begins.
+None. A0 planning may begin.
 ```
 
 ## 下一唯一动作
 
 ```text
-Initialize Git and commit the approved Line A planning baseline.
+Create and review the A0 Lesson 01 implementation card.
 ```

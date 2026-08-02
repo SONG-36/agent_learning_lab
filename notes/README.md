@@ -110,10 +110,46 @@ PASS
 - 离线调用边界与 Fake Model 验证已完成
 - 真实模型调用未进入稳定单元测试
 
+## A1 Lesson 02：结构化输出与确定性校验
+
+### Status
+
+`PENDING_CLOSURE_COMMIT`
+
+### 核心数据流
+
+`source_text → Message → AIMessage.content / raw string → json.loads → dict → Pydantic validation → SummaryResult`
+
+### 已掌握概念
+
+- JSON 文本与 Python 字典
+- `json.loads`
+- Schema
+- Pydantic
+- `BaseModel`
+- `Field`
+- `Literal`
+- `extra="forbid"`
+- `JSONDecodeError`
+- `ValidationError`
+- 结构正确不等于事实正确
+- `SummaryResult` 是给后续确定性代码消费的数据对象
+
+### 文件索引
+
+- 笔记：`notes/a1_lesson_02.md`
+- 源码：`lessons/a1_lesson_02.py`
+- 测试：`tests/test_a1_lesson_02.py`
+
+### 当前限制
+
+- 真实 Provider 集成：NOT_VERIFIED
+- 事实核验：NOT_IMPLEMENTED
+
 ## Lesson Index
 
 | Stage | Lesson | Core Concept | Status | Notes | Code | Tests | Commit |
 |---|---|---|---|---|---|---|---|
 | A0 | Lesson 01 | Deterministic Python Workflow | PASS | [Notes](a0_lesson_01.md) | [Code](../lessons/a0_lesson_01.py) | [Tests](../tests/test_a0_lesson_01.py) | 978d2c8 |
 | A1 | Lesson 01 | Single Model Call | CONDITIONAL_PASS | [Notes](a1_lesson_01.md) | [Code](../lessons/a1_lesson_01.py) | [Tests](../tests/test_a1_lesson_01.py) | 71123e9 |
-| A1 | Lesson 02 | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED |
+| A1 | Lesson 02 | Structured Output and Deterministic Validation | PASS | [Notes](a1_lesson_02.md) | [Code](../lessons/a1_lesson_02.py) | [Tests](../tests/test_a1_lesson_02.py) | PENDING_CLOSURE_COMMIT |

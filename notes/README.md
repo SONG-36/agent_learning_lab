@@ -114,7 +114,7 @@ PASS
 
 ### Status
 
-`7390776 learn: complete A1 lesson 02 structured output`
+`PASS`
 
 ### 核心数据流
 
@@ -152,4 +152,4 @@ PASS
 |---|---|---|---|---|---|---|---|
 | A0 | Lesson 01 | Deterministic Python Workflow | PASS | [Notes](a0_lesson_01.md) | [Code](../lessons/a0_lesson_01.py) | [Tests](../tests/test_a0_lesson_01.py) | 978d2c8 |
 | A1 | Lesson 01 | Single Model Call | CONDITIONAL_PASS | [Notes](a1_lesson_01.md) | [Code](../lessons/a1_lesson_01.py) | [Tests](../tests/test_a1_lesson_01.py) | 71123e9 |
-| A1 | Lesson 02 | Structured Output and Deterministic Validation | PASS | [Notes](a1_lesson_02.md) | [Code](../lessons/a1_lesson_02.py) | [Tests](../tests/test_a1_lesson_02.py) | `7390776 learn: complete A1 lesson 02 structured output` |
+| A1 | Lesson 02 | Structured Output and Deterministic Validation | PASS | [Notes](a1_lesson_02.md) | [Code](../lessons/a1_lesson_02.py) | [Tests](../tests/test_a1_lesson_02.py) | 7390776 |

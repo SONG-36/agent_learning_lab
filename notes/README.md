@@ -114,7 +114,7 @@ PASS
 
 ### Status
 
-``7390776 learn: complete A1 lesson 02 structured output``
+`7390776 learn: complete A1 lesson 02 structured output`
 
 ### 核心数据流
 

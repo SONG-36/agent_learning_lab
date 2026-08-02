@@ -202,7 +202,7 @@ Lesson 02 通过要求：
 
 ## 对应 Commit
 
-``7390776 learn: complete A1 lesson 02 structured output``
+`7390776 learn: complete A1 lesson 02 structured output`
 
 ## 16. 注意
 
